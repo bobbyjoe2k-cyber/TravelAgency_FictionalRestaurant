@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - BiteBliss Bistro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">BiteBliss Bistro</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Header -->
+    <div class="contact-header py-5">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">Contact Us</h1>
+            <p class="lead">We'd love to hear from you</p>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h2 class="mb-4">Get In Touch</h2>
+                    <div class="mb-4">
+                        <h5><i class="bi bi-geo-alt-fill me-2 text-primary"></i> Address</h5>
+                        <p> 85 Allen Avenue, Ikeja<br>Lagos, Nigeria</p>
+                    </div>
+                    <div class="mb-4">
+                        <h5><i class="bi bi-telephone-fill me-2 text-primary"></i> Phone</h5>
+                        <p>+234 555-1234</p>
+                    </div>
+                    <div class="mb-4">
+                        <h5><i class="bi bi-envelope-fill me-2 text-primary"></i> Email</h5>
+                        <p>info@bitebliss.com</p>
+                    </div>
+                    <div class="mb-4">
+                        <h5><i class="bi bi-clock-fill me-2 text-primary"></i> Hours</h5>
+                        <p>Monday - Friday: 11am - 10pm<br>
+                        Saturday - Sunday: 10am - 11pm</p>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/vt/data=Z4-yQlhZcOGs60TsfwU56lRpOiNSVHoSe76_CVofqHOa7Am_V7JWwz3kNGTS5KVADlvCeLEItOqXUIpsaIcDvLXN8mDkIYKTiGEsFeXUza5SZQlCojIBJZgHZxTS6pUtZvYw9w8YzAG71VN8eKfVz4jgc0YLjLfKOuUKWiIP6-PMNU5fYhciLKZWgP3RJZscoCi_sIo01mmrj-m4OpKYsuG-K2wb-osN5fvdeXK0PPK4Ht9d5EmCDxk3iXXgi-lZSkMz9hd6LUbGKxenC5r7PP1y5RjiIUTzP8J" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="rounded"></iframe>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h2 class="mb-4">Send Us a Message</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Phone</label>
+                            <input type="tel" class="form-control" id="phone">
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Subject</label>
+                            <select class="form-select" id="subject">
+                                <option value="reservation">Reservation</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="private-event">Private Event</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="5" required></textarea>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="newsletter">
+                            <label class="form-check-label" for="newsletter">Subscribe to our newsletter</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation CTA -->
+    <section class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="mb-4">Ready to Make a Reservation?</h2>
+            <p class="lead mb-4">Book your table online or call us directly at +234 555-1234</p>
+            <a href="#" class="btn btn-primary btn-lg">Book Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2025 BiteBliss Bistro. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
